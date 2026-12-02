@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "zh-a1-day27-s01",
+   "zh": "我想去中国旅行。",
+   "pinyin": "Wǒ xiǎng qù Zhōngguó lǚxíng.",
+   "ar": "عايز أسافر الصين",
+   "bytes": 18048
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "zh-a1-day27-s02",
+   "zh": "我要订一张机票。",
+   "pinyin": "Wǒ yào dìng yì zhāng jīpiào.",
+   "ar": "عايز أحجز تذكرة طيارة",
+   "bytes": 15168
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "zh-a1-day27-s03",
+   "zh": "这是我的护照。",
+   "pinyin": "Zhè shì wǒ de hùzhào.",
+   "ar": "ده جواز سفري",
+   "bytes": 11904
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "zh-a1-day27-s04",
+   "zh": "我订了一个房间。",
+   "pinyin": "Wǒ dìngle yí ge fángjiān.",
+   "ar": "حجزت أوضة",
+   "bytes": 15168
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "zh-a1-day27-s05",
+   "zh": "酒店在哪儿？",
+   "pinyin": "Jiǔdiàn zài nǎr?",
+   "ar": "الفندق فين؟",
+   "bytes": 12672
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "zh-a1-day27-s06",
+   "zh": "飞机几点起飞？",
+   "pinyin": "Fēijī jǐ diǎn qǐfēi?",
+   "ar": "الطيارة بتقلع الساعة كام؟",
+   "bytes": 14592
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "zh-a1-day27-s07",
+   "zh": "我的行李在这儿。",
+   "pinyin": "Wǒ de xíngli zài zhèr.",
+   "ar": "شنطتي هنا",
+   "bytes": 13248
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "zh-a1-day27-s08",
+   "zh": "我想换钱。",
+   "pinyin": "Wǒ xiǎng huànqián.",
+   "ar": "عايز أصرف فلوس",
+   "bytes": 12864
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "zh-a1-day27-s09",
+   "zh": "请帮我拍张照。",
+   "pinyin": "Qǐng bāng wǒ pāi zhāng zhào.",
+   "ar": "من فضلك صورني صورة",
+   "bytes": 14592
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "zh-a1-day27-s10",
+   "zh": "旅行很有意思！",
+   "pinyin": "Lǚxíng hěn yǒuyìsi!",
+   "ar": "السفر ممتع أوي!",
+   "bytes": 18432
+  }
+ ]
+}

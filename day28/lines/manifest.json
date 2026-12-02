@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "zh-a1-day28-s01",
+   "zh": "我很高兴。",
+   "pinyin": "Wǒ hěn gāoxìng.",
+   "ar": "أنا مبسوط",
+   "bytes": 11904
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "zh-a1-day28-s02",
+   "zh": "我今天很累。",
+   "pinyin": "Wǒ jīntiān hěn lèi.",
+   "ar": "أنا تعبان النهارده",
+   "bytes": 15552
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "zh-a1-day28-s03",
+   "zh": "他有点儿难过。",
+   "pinyin": "Tā yǒudiǎnr nánguò.",
+   "ar": "هو زعلان شوية",
+   "bytes": 13824
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "zh-a1-day28-s04",
+   "zh": "我觉得中文很有意思。",
+   "pinyin": "Wǒ juéde Zhōngwén hěn yǒuyìsi.",
+   "ar": "أنا شايف الصيني ممتع",
+   "bytes": 18432
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "zh-a1-day28-s05",
+   "zh": "你觉得怎么样？",
+   "pinyin": "Nǐ juéde zěnmeyàng?",
+   "ar": "رأيك إيه؟",
+   "bytes": 12288
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "zh-a1-day28-s06",
+   "zh": "我同意。",
+   "pinyin": "Wǒ tóngyì.",
+   "ar": "أنا موافق",
+   "bytes": 9408
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "zh-a1-day28-s07",
+   "zh": "我不同意。",
+   "pinyin": "Wǒ bù tóngyì.",
+   "ar": "أنا مش موافق",
+   "bytes": 9408
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "zh-a1-day28-s08",
+   "zh": "这个电影很好看。",
+   "pinyin": "Zhège diànyǐng hěn hǎokàn.",
+   "ar": "الفيلم ده حلو",
+   "bytes": 15552
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "zh-a1-day28-s09",
+   "zh": "我很喜欢这个主意。",
+   "pinyin": "Wǒ hěn xǐhuan zhège zhǔyi.",
+   "ar": "عجبتني الفكرة دي أوي",
+   "bytes": 18048
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "zh-a1-day28-s10",
+   "zh": "别担心，没问题！",
+   "pinyin": "Bié dānxīn, méi wèntí!",
+   "ar": "متقلقش مفيش مشكلة!",
+   "bytes": 18432
+  }
+ ]
+}
