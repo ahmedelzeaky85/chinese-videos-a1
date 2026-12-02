@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "zh-a1-day19-s01",
+   "zh": "我喜欢看书。",
+   "pinyin": "Wǒ xǐhuan kàn shū.",
+   "ar": "بحب أقرا",
+   "bytes": 13248
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "zh-a1-day19-s02",
+   "zh": "我喜欢踢足球。",
+   "pinyin": "Wǒ xǐhuan tī zúqiú.",
+   "ar": "بحب ألعب كورة",
+   "bytes": 14592
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "zh-a1-day19-s03",
+   "zh": "你有什么爱好？",
+   "pinyin": "Nǐ yǒu shénme àihào?",
+   "ar": "إيه هواياتك؟",
+   "bytes": 10944
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "zh-a1-day19-s04",
+   "zh": "我喜欢听音乐。",
+   "pinyin": "Wǒ xǐhuan tīng yīnyuè.",
+   "ar": "بحب أسمع موسيقى",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "zh-a1-day19-s05",
+   "zh": "我周末常常游泳。",
+   "pinyin": "Wǒ zhōumò chángcháng yóuyǒng.",
+   "ar": "في الويك إند بسبح كتير",
+   "bytes": 17472
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "zh-a1-day19-s06",
+   "zh": "我也喜欢看电影。",
+   "pinyin": "Wǒ yě xǐhuan kàn diànyǐng.",
+   "ar": "أنا كمان بحب أتفرج على أفلام",
+   "bytes": 18048
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "zh-a1-day19-s07",
+   "zh": "她喜欢画画。",
+   "pinyin": "Tā xǐhuan huàhuà.",
+   "ar": "هي بتحب الرسم",
+   "bytes": 13824
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "zh-a1-day19-s08",
+   "zh": "我们一起去跑步吧！",
+   "pinyin": "Wǒmen yìqǐ qù pǎobù ba!",
+   "ar": "يلا نجري مع بعض!",
+   "bytes": 12864
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "zh-a1-day19-s09",
+   "zh": "我不喜欢做饭。",
+   "pinyin": "Wǒ bù xǐhuan zuòfàn.",
+   "ar": "مبحبش أطبخ",
+   "bytes": 14208
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "zh-a1-day19-s10",
+   "zh": "你喜欢旅行吗？",
+   "pinyin": "Nǐ xǐhuan lǚxíng ma?",
+   "ar": "بتحب السفر؟",
+   "bytes": 13248
+  }
+ ]
+}
