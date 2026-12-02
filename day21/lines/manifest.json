@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "zh-a1-day21-s01",
+   "zh": "这是什么？",
+   "pinyin": "Zhè shì shénme?",
+   "ar": "ده إيه؟",
+   "bytes": 9792
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "zh-a1-day21-s02",
+   "zh": "你是谁？",
+   "pinyin": "Nǐ shì shéi?",
+   "ar": "إنت مين؟",
+   "bytes": 8832
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "zh-a1-day21-s03",
+   "zh": "你在哪儿？",
+   "pinyin": "Nǐ zài nǎr?",
+   "ar": "إنت فين؟",
+   "bytes": 9024
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "zh-a1-day21-s04",
+   "zh": "你什么时候来？",
+   "pinyin": "Nǐ shénme shíhou lái?",
+   "ar": "هتيجي إمتى؟",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "zh-a1-day21-s05",
+   "zh": "你为什么学中文？",
+   "pinyin": "Nǐ wèishénme xué Zhōngwén?",
+   "ar": "ليه بتتعلم صيني؟",
+   "bytes": 16128
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "zh-a1-day21-s06",
+   "zh": "你怎么去？",
+   "pinyin": "Nǐ zěnme qù?",
+   "ar": "هتروح إزاي؟",
+   "bytes": 11328
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "zh-a1-day21-s07",
+   "zh": "这个多少钱？",
+   "pinyin": "Zhège duōshao qián?",
+   "ar": "ده بكام؟",
+   "bytes": 16128
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "zh-a1-day21-s08",
+   "zh": "你有几个朋友？",
+   "pinyin": "Nǐ yǒu jǐ ge péngyou?",
+   "ar": "عندك كام صديق؟",
+   "bytes": 13632
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "zh-a1-day21-s09",
+   "zh": "哪个是你的？",
+   "pinyin": "Nǎge shì nǐ de?",
+   "ar": "أنهي واحد بتاعك؟",
+   "bytes": 11328
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "zh-a1-day21-s10",
+   "zh": "你可以再说一遍吗？",
+   "pinyin": "Nǐ kěyǐ zài shuō yí biàn ma?",
+   "ar": "ممكن تعيد تاني؟",
+   "bytes": 16512
+  }
+ ]
+}

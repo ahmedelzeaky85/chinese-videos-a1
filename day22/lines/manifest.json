@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "zh-a1-day22-s01",
+   "zh": "我去学校。",
+   "pinyin": "Wǒ qù xuéxiào.",
+   "ar": "أنا رايح المدرسة",
+   "bytes": 12288
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "zh-a1-day22-s02",
+   "zh": "我来这儿。",
+   "pinyin": "Wǒ lái zhèr.",
+   "ar": "أنا جاي هنا",
+   "bytes": 9408
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "zh-a1-day22-s03",
+   "zh": "我看电视。",
+   "pinyin": "Wǒ kàn diànshì.",
+   "ar": "بتفرج على التلفزيون",
+   "bytes": 16704
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "zh-a1-day22-s04",
+   "zh": "我听音乐。",
+   "pinyin": "Wǒ tīng yīnyuè.",
+   "ar": "بسمع موسيقى",
+   "bytes": 12288
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "zh-a1-day22-s05",
+   "zh": "我说中文。",
+   "pinyin": "Wǒ shuō Zhōngwén.",
+   "ar": "بتكلم صيني",
+   "bytes": 13824
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "zh-a1-day22-s06",
+   "zh": "我写字。",
+   "pinyin": "Wǒ xiě zì.",
+   "ar": "بكتب",
+   "bytes": 12672
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "zh-a1-day22-s07",
+   "zh": "我吃苹果。",
+   "pinyin": "Wǒ chī píngguǒ.",
+   "ar": "باكل تفاحة",
+   "bytes": 14592
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "zh-a1-day22-s08",
+   "zh": "我喝水。",
+   "pinyin": "Wǒ hē shuǐ.",
+   "ar": "بشرب ميه",
+   "bytes": 13248
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "zh-a1-day22-s09",
+   "zh": "我买东西。",
+   "pinyin": "Wǒ mǎi dōngxi.",
+   "ar": "بشتري حاجات",
+   "bytes": 9408
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "zh-a1-day22-s10",
+   "zh": "我想睡觉。",
+   "pinyin": "Wǒ xiǎng shuìjiào.",
+   "ar": "عايز أنام",
+   "bytes": 12288
+  }
+ ]
+}
