@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "zh-a1-day23-s01",
+   "zh": "我不是老师。",
+   "pinyin": "Wǒ bú shì lǎoshī.",
+   "ar": "أنا مش مدرس",
+   "bytes": 15552
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "zh-a1-day23-s02",
+   "zh": "我不喝咖啡。",
+   "pinyin": "Wǒ bù hē kāfēi.",
+   "ar": "مبشربش قهوة",
+   "bytes": 12288
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "zh-a1-day23-s03",
+   "zh": "我没有车。",
+   "pinyin": "Wǒ méiyǒu chē.",
+   "ar": "معنديش عربية",
+   "bytes": 12288
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "zh-a1-day23-s04",
+   "zh": "他今天不来。",
+   "pinyin": "Tā jīntiān bù lái.",
+   "ar": "هو مش جاي النهارده",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "zh-a1-day23-s05",
+   "zh": "我不知道。",
+   "pinyin": "Wǒ bù zhīdào.",
+   "ar": "مش عارف",
+   "bytes": 9984
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "zh-a1-day23-s06",
+   "zh": "我没有时间。",
+   "pinyin": "Wǒ méiyǒu shíjiān.",
+   "ar": "معنديش وقت",
+   "bytes": 13248
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "zh-a1-day23-s07",
+   "zh": "这不贵。",
+   "pinyin": "Zhè bú guì.",
+   "ar": "ده مش غالي",
+   "bytes": 9408
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "zh-a1-day23-s08",
+   "zh": "我昨天没去上班。",
+   "pinyin": "Wǒ zuótiān méi qù shàngbān.",
+   "ar": "إمبارح مروحتش الشغل",
+   "bytes": 18048
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "zh-a1-day23-s09",
+   "zh": "我不会开车。",
+   "pinyin": "Wǒ bú huì kāichē.",
+   "ar": "مبعرفش أسوق",
+   "bytes": 11904
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "zh-a1-day23-s10",
+   "zh": "不，谢谢。",
+   "pinyin": "Bù, xièxie.",
+   "ar": "لأ شكراً",
+   "bytes": 11712
+  }
+ ]
+}
