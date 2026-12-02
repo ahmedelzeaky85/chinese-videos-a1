@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 10,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "zh-a1-day10-s01",
+   "zh": "请给我菜单。",
+   "pinyin": "Qǐng gěi wǒ càidān.",
+   "ar": "من فضلك إدّيني المنيو",
+   "bytes": 12864
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "zh-a1-day10-s02",
+   "zh": "我要这个。",
+   "pinyin": "Wǒ yào zhège.",
+   "ar": "عايز ده",
+   "bytes": 10752
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "zh-a1-day10-s03",
+   "zh": "你们有什么饮料？",
+   "pinyin": "Nǐmen yǒu shénme yǐnliào?",
+   "ar": "عندكم مشروبات إيه؟",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "zh-a1-day10-s04",
+   "zh": "我要一碗面条。",
+   "pinyin": "Wǒ yào yì wǎn miàntiáo.",
+   "ar": "عايز طبق نودلز",
+   "bytes": 16704
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "zh-a1-day10-s05",
+   "zh": "不要辣的。",
+   "pinyin": "Bú yào là de.",
+   "ar": "من غير حار",
+   "bytes": 10368
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "zh-a1-day10-s06",
+   "zh": "请再来一杯水。",
+   "pinyin": "Qǐng zài lái yì bēi shuǐ.",
+   "ar": "من فضلك كوباية ميه كمان",
+   "bytes": 14784
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "zh-a1-day10-s07",
+   "zh": "好吃极了！",
+   "pinyin": "Hǎochī jí le!",
+   "ar": "حلو جداً!",
+   "bytes": 14592
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "zh-a1-day10-s08",
+   "zh": "请结账。",
+   "pinyin": "Qǐng jiézhàng.",
+   "ar": "الحساب من فضلك",
+   "bytes": 8832
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "zh-a1-day10-s09",
+   "zh": "一共多少钱？",
+   "pinyin": "Yígòng duōshao qián?",
+   "ar": "الإجمالي كام؟",
+   "bytes": 12672
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "zh-a1-day10-s10",
+   "zh": "谢谢，再见！",
+   "pinyin": "Xièxie, zàijiàn!",
+   "ar": "شكراً مع السلامة",
+   "bytes": 11712
+  }
+ ]
+}
