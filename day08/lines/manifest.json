@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "zh-a1-day08-s01",
+   "zh": "现在几点？",
+   "pinyin": "Xiànzài jǐ diǎn?",
+   "ar": "الساعة كام دلوقتي؟",
+   "bytes": 11904
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "zh-a1-day08-s02",
+   "zh": "现在八点。",
+   "pinyin": "Xiànzài bā diǎn.",
+   "ar": "الساعة تمانية دلوقتي",
+   "bytes": 10944
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "zh-a1-day08-s03",
+   "zh": "现在三点半。",
+   "pinyin": "Xiànzài sān diǎn bàn.",
+   "ar": "الساعة تلاتة ونص",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "zh-a1-day08-s04",
+   "zh": "现在九点十分。",
+   "pinyin": "Xiànzài jiǔ diǎn shí fēn.",
+   "ar": "الساعة تسعة وعشرة",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "zh-a1-day08-s05",
+   "zh": "我七点起床。",
+   "pinyin": "Wǒ qī diǎn qǐchuáng.",
+   "ar": "بصحى الساعة سبعة",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "zh-a1-day08-s06",
+   "zh": "我八点去上班。",
+   "pinyin": "Wǒ bā diǎn qù shàngbān.",
+   "ar": "بروح الشغل الساعة تمانية",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "zh-a1-day08-s07",
+   "zh": "中午十二点吃饭。",
+   "pinyin": "Zhōngwǔ shí'èr diǎn chīfàn.",
+   "ar": "بنتغدى الساعة اتناشر الضهر",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "zh-a1-day08-s08",
+   "zh": "会议几点开始？",
+   "pinyin": "Huìyì jǐ diǎn kāishǐ?",
+   "ar": "الاجتماع بيبدأ الساعة كام؟",
+   "bytes": 14208
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "zh-a1-day08-s09",
+   "zh": "现在太晚了。",
+   "pinyin": "Xiànzài tài wǎn le.",
+   "ar": "الوقت متأخر أوي دلوقتي",
+   "bytes": 14208
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "zh-a1-day08-s10",
+   "zh": "晚上十一点睡觉。",
+   "pinyin": "Wǎnshang shíyī diǎn shuìjiào.",
+   "ar": "بنام الساعة حداشر بالليل",
+   "bytes": 16512
+  }
+ ]
+}

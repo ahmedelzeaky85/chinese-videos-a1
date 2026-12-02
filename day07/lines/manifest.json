@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "zh-a1-day07-s01",
+   "zh": "今天星期一。",
+   "pinyin": "Jīntiān xīngqīyī.",
+   "ar": "النهارده الإثنين",
+   "bytes": 14784
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "zh-a1-day07-s02",
+   "zh": "明天星期二。",
+   "pinyin": "Míngtiān xīngqī'èr.",
+   "ar": "بكرة التلات",
+   "bytes": 15552
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "zh-a1-day07-s03",
+   "zh": "昨天星期天。",
+   "pinyin": "Zuótiān xīngqītiān.",
+   "ar": "إمبارح الأحد",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "zh-a1-day07-s04",
+   "zh": "今天星期几？",
+   "pinyin": "Jīntiān xīngqī jǐ?",
+   "ar": "النهارده أنهي يوم؟",
+   "bytes": 13824
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "zh-a1-day07-s05",
+   "zh": "我星期三上课。",
+   "pinyin": "Wǒ xīngqīsān shàngkè.",
+   "ar": "عندي حصة يوم الأربع",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "zh-a1-day07-s06",
+   "zh": "星期五我休息。",
+   "pinyin": "Xīngqīwǔ wǒ xiūxi.",
+   "ar": "الجمعة باخد إجازة",
+   "bytes": 13248
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "zh-a1-day07-s07",
+   "zh": "周末我在家。",
+   "pinyin": "Zhōumò wǒ zài jiā.",
+   "ar": "في الويك إند بكون في البيت",
+   "bytes": 14784
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "zh-a1-day07-s08",
+   "zh": "你星期六做什么？",
+   "pinyin": "Nǐ xīngqīliù zuò shénme?",
+   "ar": "بتعمل إيه يوم السبت؟",
+   "bytes": 15552
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "zh-a1-day07-s09",
+   "zh": "我星期四有空。",
+   "pinyin": "Wǒ xīngqīsì yǒu kòng.",
+   "ar": "أنا فاضي يوم الخميس",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "zh-a1-day07-s10",
+   "zh": "下个星期见！",
+   "pinyin": "Xià ge xīngqī jiàn!",
+   "ar": "نتقابل الأسبوع الجاي",
+   "bytes": 12672
+  }
+ ]
+}
