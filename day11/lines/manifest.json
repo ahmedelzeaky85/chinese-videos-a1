@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "zh-a1-day11-s01",
+   "zh": "这个多少钱？",
+   "pinyin": "Zhège duōshao qián?",
+   "ar": "ده بكام؟",
+   "bytes": 10752
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "zh-a1-day11-s02",
+   "zh": "太贵了！",
+   "pinyin": "Tài guì le!",
+   "ar": "غالي أوي!",
+   "bytes": 13824
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "zh-a1-day11-s03",
+   "zh": "能便宜一点吗？",
+   "pinyin": "Néng piányi yìdiǎn ma?",
+   "ar": "ينفع أرخص شوية؟",
+   "bytes": 15168
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "zh-a1-day11-s04",
+   "zh": "我要这个。",
+   "pinyin": "Wǒ yào zhège.",
+   "ar": "هاخد ده",
+   "bytes": 9792
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "zh-a1-day11-s05",
+   "zh": "你们有大一点的吗？",
+   "pinyin": "Nǐmen yǒu dà yìdiǎn de ma?",
+   "ar": "عندكم أكبر شوية؟",
+   "bytes": 15168
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "zh-a1-day11-s06",
+   "zh": "我可以试一下吗？",
+   "pinyin": "Wǒ kěyǐ shì yíxià ma?",
+   "ar": "ينفع أجرب؟",
+   "bytes": 14208
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "zh-a1-day11-s07",
+   "zh": "我只看看。",
+   "pinyin": "Wǒ zhǐ kànkan.",
+   "ar": "أنا بتفرج بس",
+   "bytes": 10752
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "zh-a1-day11-s08",
+   "zh": "可以用卡吗？",
+   "pinyin": "Kěyǐ yòng kǎ ma?",
+   "ar": "ينفع أدفع بالكارت؟",
+   "bytes": 11904
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "zh-a1-day11-s09",
+   "zh": "我买两个。",
+   "pinyin": "Wǒ mǎi liǎng ge.",
+   "ar": "هشتري اتنين",
+   "bytes": 11328
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "zh-a1-day11-s10",
+   "zh": "请给我一个袋子。",
+   "pinyin": "Qǐng gěi wǒ yí ge dàizi.",
+   "ar": "من فضلك إدّيني كيس",
+   "bytes": 14784
+  }
+ ]
+}

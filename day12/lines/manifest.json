@@ -1,0 +1,188 @@
+{
+ "level": "a1",
+ "day": 12,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "zh-a1-day12-s01",
+   "zh": "欧麦尔，现在几点？",
+   "pinyin": "Ōumàiěr, xiànzài jǐ diǎn?",
+   "ar": "عمر الساعة كام دلوقتي؟",
+   "bytes": 14208
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "zh-a1-day12-s02",
+   "zh": "现在十二点。你饿了吗？",
+   "pinyin": "Xiànzài shí'èr diǎn. Nǐ è le ma?",
+   "ar": "الساعة اتناشر. جعانة؟",
+   "bytes": 23232
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "zh-a1-day12-s03",
+   "zh": "我饿了。我们去餐厅吧！",
+   "pinyin": "Wǒ è le. Wǒmen qù cāntīng ba!",
+   "ar": "أيوه جعانة. يلا نروح المطعم!",
+   "bytes": 20544
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "zh-a1-day12-s04",
+   "zh": "好的。今天星期几？",
+   "pinyin": "Hǎo de. Jīntiān xīngqī jǐ?",
+   "ar": "تمام. النهارده أنهي يوم؟",
+   "bytes": 22272
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "zh-a1-day12-s05",
+   "zh": "今天星期三。",
+   "pinyin": "Jīntiān xīngqīsān.",
+   "ar": "النهارده الأربع",
+   "bytes": 12864
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "zh-a1-day12-s06",
+   "zh": "请给我菜单。",
+   "pinyin": "Qǐng gěi wǒ càidān.",
+   "ar": "من فضلك إدّيني المنيو",
+   "bytes": 12288
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "zh-a1-day12-s07",
+   "zh": "你想吃什么？",
+   "pinyin": "Nǐ xiǎng chī shénme?",
+   "ar": "عايز تاكل إيه؟",
+   "bytes": 11712
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "zh-a1-day12-s08",
+   "zh": "我要一碗面条。不要辣的。",
+   "pinyin": "Wǒ yào yì wǎn miàntiáo. Bú yào là de.",
+   "ar": "عايز طبق نودلز من غير حار",
+   "bytes": 23424
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "zh-a1-day12-s09",
+   "zh": "我吃米饭和鸡肉。",
+   "pinyin": "Wǒ chī mǐfàn hé jīròu.",
+   "ar": "أنا هاكل رز وفراخ",
+   "bytes": 19392
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "zh-a1-day12-s10",
+   "zh": "你想喝什么？",
+   "pinyin": "Nǐ xiǎng hē shénme?",
+   "ar": "عايزة تشربي إيه؟",
+   "bytes": 11712
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "zh-a1-day12-s11",
+   "zh": "我喜欢喝茶。你呢？",
+   "pinyin": "Wǒ xǐhuan hē chá. Nǐ ne?",
+   "ar": "بحب الشاي. وإنت؟",
+   "bytes": 20352
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "zh-a1-day12-s12",
+   "zh": "我要一杯咖啡。",
+   "pinyin": "Wǒ yào yì bēi kāfēi.",
+   "ar": "عايز كوباية قهوة",
+   "bytes": 14784
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "zh-a1-day12-s13",
+   "zh": "这个很好吃！",
+   "pinyin": "Zhège hěn hǎochī!",
+   "ar": "ده حلو أوي!",
+   "bytes": 14784
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "zh-a1-day12-s14",
+   "zh": "好吃极了！",
+   "pinyin": "Hǎochī jí le!",
+   "ar": "حلو جداً!",
+   "bytes": 14208
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "zh-a1-day12-s15",
+   "zh": "请结账。一共多少钱？",
+   "pinyin": "Qǐng jiézhàng. Yígòng duōshao qián?",
+   "ar": "الحساب من فضلك. الإجمالي كام؟",
+   "bytes": 17472
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "zh-a1-day12-s16",
+   "zh": "太贵了！",
+   "pinyin": "Tài guì le!",
+   "ar": "غالي أوي!",
+   "bytes": 14208
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "zh-a1-day12-s17",
+   "zh": "可以用卡吗？",
+   "pinyin": "Kěyǐ yòng kǎ ma?",
+   "ar": "ينفع بالكارت؟",
+   "bytes": 13248
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "zh-a1-day12-s18",
+   "zh": "可以。谢谢，再见！",
+   "pinyin": "Kěyǐ. Xièxie, zàijiàn!",
+   "ar": "ينفع. شكراً مع السلامة",
+   "bytes": 16512
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "zh-a1-day12-s19",
+   "zh": "我们下个星期见！",
+   "pinyin": "Wǒmen xià ge xīngqī jiàn!",
+   "ar": "نتقابل الأسبوع الجاي!",
+   "bytes": 14784
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "zh-a1-day12-s20",
+   "zh": "好的，下个星期见！",
+   "pinyin": "Hǎo de, xià ge xīngqī jiàn!",
+   "ar": "تمام نتقابل الأسبوع الجاي!",
+   "bytes": 15744
+  }
+ ]
+}
