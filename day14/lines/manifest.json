@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "zh-a1-day14-s01",
+   "zh": "我早上七点起床。",
+   "pinyin": "Wǒ zǎoshang qī diǎn qǐchuáng.",
+   "ar": "بصحى الساعة سبعة الصبح",
+   "bytes": 15744
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "zh-a1-day14-s02",
+   "zh": "我先洗脸，然后刷牙。",
+   "pinyin": "Wǒ xiān xǐliǎn, ránhòu shuāyá.",
+   "ar": "بغسل وشي الأول وبعدين أغسل سناني",
+   "bytes": 18624
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "zh-a1-day14-s03",
+   "zh": "我喝咖啡，吃早饭。",
+   "pinyin": "Wǒ hē kāfēi, chī zǎofàn.",
+   "ar": "بشرب قهوة وبفطر",
+   "bytes": 19008
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "zh-a1-day14-s04",
+   "zh": "我八点去上班。",
+   "pinyin": "Wǒ bā diǎn qù shàngbān.",
+   "ar": "بروح الشغل الساعة تمانية",
+   "bytes": 18624
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "zh-a1-day14-s05",
+   "zh": "中午我在公司吃饭。",
+   "pinyin": "Zhōngwǔ wǒ zài gōngsī chīfàn.",
+   "ar": "الضهر بتغدى في الشركة",
+   "bytes": 18624
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "zh-a1-day14-s06",
+   "zh": "下午我学习中文。",
+   "pinyin": "Xiàwǔ wǒ xuéxí Zhōngwén.",
+   "ar": "بعد الضهر بتعلم صيني",
+   "bytes": 19008
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "zh-a1-day14-s07",
+   "zh": "晚上我回家。",
+   "pinyin": "Wǎnshang wǒ huí jiā.",
+   "ar": "بالليل برجع البيت",
+   "bytes": 14784
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "zh-a1-day14-s08",
+   "zh": "我常常看电视。",
+   "pinyin": "Wǒ chángcháng kàn diànshì.",
+   "ar": "بتفرج على التلفزيون كتير",
+   "bytes": 14208
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "zh-a1-day14-s09",
+   "zh": "我十一点睡觉。",
+   "pinyin": "Wǒ shíyī diǎn shuìjiào.",
+   "ar": "بنام الساعة حداشر",
+   "bytes": 15744
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "zh-a1-day14-s10",
+   "zh": "这是我的一天。",
+   "pinyin": "Zhè shì wǒ de yì tiān.",
+   "ar": "ده يومي",
+   "bytes": 16128
+  }
+ ]
+}

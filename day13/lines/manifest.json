@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "zh-a1-day13-s01",
+   "zh": "这是我的家。",
+   "pinyin": "Zhè shì wǒ de jiā.",
+   "ar": "ده بيتي",
+   "bytes": 11904
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "zh-a1-day13-s02",
+   "zh": "我家有三个房间。",
+   "pinyin": "Wǒ jiā yǒu sān ge fángjiān.",
+   "ar": "بيتي فيه تلات أوض",
+   "bytes": 17664
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "zh-a1-day13-s03",
+   "zh": "客厅很大。",
+   "pinyin": "Kètīng hěn dà.",
+   "ar": "الصالة كبيرة",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "zh-a1-day13-s04",
+   "zh": "厨房在这儿。",
+   "pinyin": "Chúfáng zài zhèr.",
+   "ar": "المطبخ هنا",
+   "bytes": 9984
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "zh-a1-day13-s05",
+   "zh": "我的卧室很小。",
+   "pinyin": "Wǒ de wòshì hěn xiǎo.",
+   "ar": "أوضة نومي صغيرة",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "zh-a1-day13-s06",
+   "zh": "洗手间在哪儿？",
+   "pinyin": "Xǐshǒujiān zài nǎr?",
+   "ar": "الحمام فين؟",
+   "bytes": 13248
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "zh-a1-day13-s07",
+   "zh": "桌子上有一本书。",
+   "pinyin": "Zhuōzi shàng yǒu yì běn shū.",
+   "ar": "على الترابيزة كتاب",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "zh-a1-day13-s08",
+   "zh": "椅子在桌子旁边。",
+   "pinyin": "Yǐzi zài zhuōzi pángbiān.",
+   "ar": "الكرسي جنب الترابيزة",
+   "bytes": 17664
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "zh-a1-day13-s09",
+   "zh": "我家有一个小花园。",
+   "pinyin": "Wǒ jiā yǒu yí ge xiǎo huāyuán.",
+   "ar": "في بيتي جنينة صغيرة",
+   "bytes": 16512
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "zh-a1-day13-s10",
+   "zh": "我喜欢我的家。",
+   "pinyin": "Wǒ xǐhuan wǒ de jiā.",
+   "ar": "أنا بحب بيتي",
+   "bytes": 14784
+  }
+ ]
+}
