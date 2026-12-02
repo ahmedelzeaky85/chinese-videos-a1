@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "zh-a1-day26-s01",
+   "zh": "我想买一件衬衫。",
+   "pinyin": "Wǒ xiǎng mǎi yí jiàn chènshān.",
+   "ar": "عايز أشتري قميص",
+   "bytes": 15168
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "zh-a1-day26-s02",
+   "zh": "这条裤子很漂亮。",
+   "pinyin": "Zhè tiáo kùzi hěn piàoliang.",
+   "ar": "البنطلون ده حلو",
+   "bytes": 17472
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "zh-a1-day26-s03",
+   "zh": "你穿几号？",
+   "pinyin": "Nǐ chuān jǐ hào?",
+   "ar": "مقاسك كام؟",
+   "bytes": 10944
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "zh-a1-day26-s04",
+   "zh": "这件太小了。",
+   "pinyin": "Zhè jiàn tài xiǎo le.",
+   "ar": "ده صغير أوي",
+   "bytes": 16128
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "zh-a1-day26-s05",
+   "zh": "有别的颜色吗？",
+   "pinyin": "Yǒu bié de yánsè ma?",
+   "ar": "فيه ألوان تانية؟",
+   "bytes": 14592
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "zh-a1-day26-s06",
+   "zh": "我喜欢这双鞋。",
+   "pinyin": "Wǒ xǐhuan zhè shuāng xié.",
+   "ar": "بحب الجزمة دي",
+   "bytes": 12864
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "zh-a1-day26-s07",
+   "zh": "冬天我穿外套。",
+   "pinyin": "Dōngtiān wǒ chuān wàitào.",
+   "ar": "في الشتا بلبس جاكيت",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "zh-a1-day26-s08",
+   "zh": "夏天我穿T恤。",
+   "pinyin": "Xiàtiān wǒ chuān T xù.",
+   "ar": "في الصيف بلبس تيشيرت",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "zh-a1-day26-s09",
+   "zh": "这件衣服多少钱？",
+   "pinyin": "Zhè jiàn yīfu duōshao qián?",
+   "ar": "الهدوم دي بكام؟",
+   "bytes": 14784
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "zh-a1-day26-s10",
+   "zh": "我买这件。",
+   "pinyin": "Wǒ mǎi zhè jiàn.",
+   "ar": "هاخد دي",
+   "bytes": 9984
+  }
+ ]
+}

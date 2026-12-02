@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "zh-a1-day25-s01",
+   "zh": "这个城市很大。",
+   "pinyin": "Zhège chéngshì hěn dà.",
+   "ar": "المدينة دي كبيرة",
+   "bytes": 15744
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "zh-a1-day25-s02",
+   "zh": "银行在超市旁边。",
+   "pinyin": "Yínháng zài chāoshì pángbiān.",
+   "ar": "البنك جنب السوبر ماركت",
+   "bytes": 18048
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "zh-a1-day25-s03",
+   "zh": "医院在哪儿？",
+   "pinyin": "Yīyuàn zài nǎr?",
+   "ar": "المستشفى فين؟",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "zh-a1-day25-s04",
+   "zh": "附近有咖啡店吗？",
+   "pinyin": "Fùjìn yǒu kāfēidiàn ma?",
+   "ar": "فيه كافيه قريب؟",
+   "bytes": 15168
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "zh-a1-day25-s05",
+   "zh": "公园在学校前面。",
+   "pinyin": "Gōngyuán zài xuéxiào qiánmiàn.",
+   "ar": "الحديقة قدام المدرسة",
+   "bytes": 18048
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "zh-a1-day25-s06",
+   "zh": "邮局离这儿很近。",
+   "pinyin": "Yóujú lí zhèr hěn jìn.",
+   "ar": "مكتب البريد قريب من هنا",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "zh-a1-day25-s07",
+   "zh": "商店九点开门。",
+   "pinyin": "Shāngdiàn jiǔ diǎn kāimén.",
+   "ar": "المحلات بتفتح الساعة تسعة",
+   "bytes": 15552
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "zh-a1-day25-s08",
+   "zh": "这条街很安静。",
+   "pinyin": "Zhè tiáo jiē hěn ānjìng.",
+   "ar": "الشارع ده هادي",
+   "bytes": 18432
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "zh-a1-day25-s09",
+   "zh": "我们去博物馆吧！",
+   "pinyin": "Wǒmen qù bówùguǎn ba!",
+   "ar": "يلا نروح المتحف!",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "zh-a1-day25-s10",
+   "zh": "我很喜欢这个城市。",
+   "pinyin": "Wǒ hěn xǐhuan zhège chéngshì.",
+   "ar": "أنا بحب المدينة دي أوي",
+   "bytes": 21888
+  }
+ ]
+}
