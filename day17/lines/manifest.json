@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "zh-a1-day17-s01",
+   "zh": "我不舒服。",
+   "pinyin": "Wǒ bù shūfu.",
+   "ar": "أنا مش مرتاح",
+   "bytes": 11904
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "zh-a1-day17-s02",
+   "zh": "我头疼。",
+   "pinyin": "Wǒ tóu téng.",
+   "ar": "عندي صداع",
+   "bytes": 11328
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "zh-a1-day17-s03",
+   "zh": "我肚子疼。",
+   "pinyin": "Wǒ dùzi téng.",
+   "ar": "بطني بتوجعني",
+   "bytes": 10752
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "zh-a1-day17-s04",
+   "zh": "我发烧了。",
+   "pinyin": "Wǒ fāshāo le.",
+   "ar": "عندي سخونية",
+   "bytes": 12672
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "zh-a1-day17-s05",
+   "zh": "我咳嗽三天了。",
+   "pinyin": "Wǒ késou sān tiān le.",
+   "ar": "بكح من تلات أيام",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "zh-a1-day17-s06",
+   "zh": "我需要看医生。",
+   "pinyin": "Wǒ xūyào kàn yīshēng.",
+   "ar": "محتاج أروح للدكتور",
+   "bytes": 12672
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "zh-a1-day17-s07",
+   "zh": "医生说我要多休息。",
+   "pinyin": "Yīshēng shuō wǒ yào duō xiūxi.",
+   "ar": "الدكتور قال أرتاح أكتر",
+   "bytes": 18048
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "zh-a1-day17-s08",
+   "zh": "我要吃药吗？",
+   "pinyin": "Wǒ yào chī yào ma?",
+   "ar": "لازم آخد دوا؟",
+   "bytes": 12864
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "zh-a1-day17-s09",
+   "zh": "一天吃三次。",
+   "pinyin": "Yì tiān chī sān cì.",
+   "ar": "خده تلات مرات في اليوم",
+   "bytes": 15552
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "zh-a1-day17-s10",
+   "zh": "谢谢医生！",
+   "pinyin": "Xièxie yīshēng!",
+   "ar": "شكراً يا دكتور!",
+   "bytes": 11712
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "level": "a1",
+ "day": 18,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "zh-a1-day18-s01",
+   "zh": "欧麦尔，这是我的家。",
+   "pinyin": "Ōumàiěr, zhè shì wǒ de jiā.",
+   "ar": "عمر ده بيتي",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "zh-a1-day18-s02",
+   "zh": "你的家很大！",
+   "pinyin": "Nǐ de jiā hěn dà!",
+   "ar": "بيتك كبير!",
+   "bytes": 15744
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "zh-a1-day18-s03",
+   "zh": "我家有三个房间。",
+   "pinyin": "Wǒ jiā yǒu sān ge fángjiān.",
+   "ar": "بيتي فيه تلات أوض",
+   "bytes": 17664
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "zh-a1-day18-s04",
+   "zh": "洗手间在哪儿？",
+   "pinyin": "Xǐshǒujiān zài nǎr?",
+   "ar": "الحمام فين؟",
+   "bytes": 12288
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "zh-a1-day18-s05",
+   "zh": "厨房在这儿。",
+   "pinyin": "Chúfáng zài zhèr.",
+   "ar": "المطبخ هنا",
+   "bytes": 12288
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "zh-a1-day18-s06",
+   "zh": "你早上几点起床？",
+   "pinyin": "Nǐ zǎoshang jǐ diǎn qǐchuáng?",
+   "ar": "بتصحي الساعة كام الصبح؟",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "zh-a1-day18-s07",
+   "zh": "我早上七点起床。",
+   "pinyin": "Wǒ zǎoshang qī diǎn qǐchuáng.",
+   "ar": "بصحى الساعة سبعة الصبح",
+   "bytes": 18624
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "zh-a1-day18-s08",
+   "zh": "你怎么去上班？",
+   "pinyin": "Nǐ zěnme qù shàngbān?",
+   "ar": "بتروحي الشغل إزاي؟",
+   "bytes": 11904
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "zh-a1-day18-s09",
+   "zh": "我坐地铁去上班。",
+   "pinyin": "Wǒ zuò dìtiě qù shàngbān.",
+   "ar": "باخد المترو للشغل",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "zh-a1-day18-s10",
+   "zh": "到那儿要二十分钟吗？",
+   "pinyin": "Dào nàr yào èrshí fēnzhōng ma?",
+   "ar": "بياخد عشرين دقيقة؟",
+   "bytes": 18048
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "zh-a1-day18-s11",
+   "zh": "是的。我晚上回家。",
+   "pinyin": "Shì de. Wǎnshang wǒ huí jiā.",
+   "ar": "أيوه. وبرجع البيت بالليل",
+   "bytes": 18048
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "zh-a1-day18-s12",
+   "zh": "今天天气很好。",
+   "pinyin": "Jīntiān tiānqì hěn hǎo.",
+   "ar": "الجو حلو النهارده",
+   "bytes": 13632
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "zh-a1-day18-s13",
+   "zh": "是的，今天是晴天。",
+   "pinyin": "Shì de, jīntiān shì qíngtiān.",
+   "ar": "أيوه النهارده يوم مشمس",
+   "bytes": 19008
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "zh-a1-day18-s14",
+   "zh": "明天会下雨吗？",
+   "pinyin": "Míngtiān huì xiàyǔ ma?",
+   "ar": "هتمطر بكرة؟",
+   "bytes": 15168
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "zh-a1-day18-s15",
+   "zh": "我不知道。带伞吧！",
+   "pinyin": "Wǒ bù zhīdào. Dài sǎn ba!",
+   "ar": "مش عارفة. خد شمسية!",
+   "bytes": 16704
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "zh-a1-day18-s16",
+   "zh": "我不舒服。我头疼。",
+   "pinyin": "Wǒ bù shūfu. Wǒ tóu téng.",
+   "ar": "أنا مش مرتاح. عندي صداع",
+   "bytes": 18432
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "zh-a1-day18-s17",
+   "zh": "你需要看医生。",
+   "pinyin": "Nǐ xūyào kàn yīshēng.",
+   "ar": "لازم تروح للدكتور",
+   "bytes": 16128
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "zh-a1-day18-s18",
+   "zh": "好的，我要多休息。",
+   "pinyin": "Hǎo de, wǒ yào duō xiūxi.",
+   "ar": "تمام هرتاح أكتر",
+   "bytes": 16128
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "zh-a1-day18-s19",
+   "zh": "谢谢你，再见！",
+   "pinyin": "Xièxie nǐ, zàijiàn!",
+   "ar": "شكراً ليك مع السلامة",
+   "bytes": 14208
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "zh-a1-day18-s20",
+   "zh": "再见，莎拉！",
+   "pinyin": "Zàijiàn, Shālā!",
+   "ar": "مع السلامة سارة",
+   "bytes": 12672
+  }
+ ]
+}
