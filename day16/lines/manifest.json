@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "zh-a1-day16-s01",
+   "zh": "今天天气很好。",
+   "pinyin": "Jīntiān tiānqì hěn hǎo.",
+   "ar": "الجو النهارده حلو",
+   "bytes": 14592
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "zh-a1-day16-s02",
+   "zh": "今天很热。",
+   "pinyin": "Jīntiān hěn rè.",
+   "ar": "النهارده حر",
+   "bytes": 12672
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "zh-a1-day16-s03",
+   "zh": "今天很冷。",
+   "pinyin": "Jīntiān hěn lěng.",
+   "ar": "النهارده برد",
+   "bytes": 12288
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "zh-a1-day16-s04",
+   "zh": "外面在下雨。",
+   "pinyin": "Wàimiàn zài xiàyǔ.",
+   "ar": "برا بتمطر",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "zh-a1-day16-s05",
+   "zh": "明天会下雪吗？",
+   "pinyin": "Míngtiān huì xiàxuě ma?",
+   "ar": "هتتلج بكرة؟",
+   "bytes": 15552
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "zh-a1-day16-s06",
+   "zh": "今天有风。",
+   "pinyin": "Jīntiān yǒu fēng.",
+   "ar": "النهارده فيه هوا",
+   "bytes": 11328
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "zh-a1-day16-s07",
+   "zh": "今天是晴天。",
+   "pinyin": "Jīntiān shì qíngtiān.",
+   "ar": "النهارده يوم مشمس",
+   "bytes": 16704
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "zh-a1-day16-s08",
+   "zh": "夏天很热，冬天很冷。",
+   "pinyin": "Xiàtiān hěn rè, dōngtiān hěn lěng.",
+   "ar": "الصيف حر والشتا برد",
+   "bytes": 23232
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "zh-a1-day16-s09",
+   "zh": "我喜欢春天。",
+   "pinyin": "Wǒ xǐhuan chūntiān.",
+   "ar": "بحب الربيع",
+   "bytes": 13248
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "zh-a1-day16-s10",
+   "zh": "带伞吧！",
+   "pinyin": "Dài sǎn ba!",
+   "ar": "خد شمسية معاك!",
+   "bytes": 10368
+  }
+ ]
+}

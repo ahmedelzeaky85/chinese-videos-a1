@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "zh-a1-day15-s01",
+   "zh": "我坐地铁去上班。",
+   "pinyin": "Wǒ zuò dìtiě qù shàngbān.",
+   "ar": "باخد المترو للشغل",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "zh-a1-day15-s02",
+   "zh": "公共汽车站在哪儿？",
+   "pinyin": "Gōnggòng qìchē zhàn zài nǎr?",
+   "ar": "موقف الأتوبيس فين؟",
+   "bytes": 16704
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "zh-a1-day15-s03",
+   "zh": "我想去机场。",
+   "pinyin": "Wǒ xiǎng qù jīchǎng.",
+   "ar": "عايز أروح المطار",
+   "bytes": 12864
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "zh-a1-day15-s04",
+   "zh": "去火车站怎么走？",
+   "pinyin": "Qù huǒchēzhàn zěnme zǒu?",
+   "ar": "إزاي أروح محطة القطر؟",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "zh-a1-day15-s05",
+   "zh": "一直走，然后往右拐。",
+   "pinyin": "Yìzhí zǒu, ránhòu wǎng yòu guǎi.",
+   "ar": "امشي على طول وبعدين لف يمين",
+   "bytes": 19968
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "zh-a1-day15-s06",
+   "zh": "坐出租车要多少钱？",
+   "pinyin": "Zuò chūzūchē yào duōshao qián?",
+   "ar": "التاكسي هيكلف كام؟",
+   "bytes": 18048
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "zh-a1-day15-s07",
+   "zh": "我开车去。",
+   "pinyin": "Wǒ kāichē qù.",
+   "ar": "هروح بالعربية",
+   "bytes": 11904
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "zh-a1-day15-s08",
+   "zh": "到那儿要二十分钟。",
+   "pinyin": "Dào nàr yào èrshí fēnzhōng.",
+   "ar": "الوصول هناك عشرين دقيقة",
+   "bytes": 15552
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "zh-a1-day15-s09",
+   "zh": "请在这儿停车。",
+   "pinyin": "Qǐng zài zhèr tíngchē.",
+   "ar": "من فضلك وقف هنا",
+   "bytes": 12288
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "zh-a1-day15-s10",
+   "zh": "这趟车去市中心吗？",
+   "pinyin": "Zhè tàng chē qù shì zhōngxīn ma?",
+   "ar": "الأتوبيس ده رايح وسط البلد؟",
+   "bytes": 17664
+  }
+ ]
+}
