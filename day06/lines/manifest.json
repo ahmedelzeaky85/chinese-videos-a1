@@ -1,0 +1,188 @@
+{
+ "level": "a1",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "zh-a1-day06-s01",
+   "zh": "你好，欧麦尔！你好吗？",
+   "pinyin": "Nǐ hǎo, Ōumàiěr! Nǐ hǎo ma?",
+   "ar": "أهلاً عمر! إزيك؟",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "zh-a1-day06-s02",
+   "zh": "你好，莎拉！我很好，谢谢。你呢？",
+   "pinyin": "Nǐ hǎo, Shālā! Wǒ hěn hǎo, xièxie. Nǐ ne?",
+   "ar": "أهلاً سارة! كويس شكراً. وإنتي؟",
+   "bytes": 27648
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "zh-a1-day06-s03",
+   "zh": "我也很好，谢谢。",
+   "pinyin": "Wǒ yě hěn hǎo, xièxie.",
+   "ar": "أنا كمان كويسة شكراً",
+   "bytes": 15552
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "zh-a1-day06-s04",
+   "zh": "你叫什么名字？",
+   "pinyin": "Nǐ jiào shénme míngzi?",
+   "ar": "اسمك إيه؟",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "zh-a1-day06-s05",
+   "zh": "我叫莎拉。你叫什么名字？",
+   "pinyin": "Wǒ jiào Shālā. Nǐ jiào shénme míngzi?",
+   "ar": "اسمي سارة. واسمك؟",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "zh-a1-day06-s06",
+   "zh": "我叫欧麦尔。很高兴认识你！",
+   "pinyin": "Wǒ jiào Ōumàiěr. Hěn gāoxìng rènshi nǐ!",
+   "ar": "اسمي عمر. تشرفت",
+   "bytes": 21888
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "zh-a1-day06-s07",
+   "zh": "我也很高兴认识你。你是哪国人？",
+   "pinyin": "Wǒ yě hěn gāoxìng rènshi nǐ. Nǐ shì nǎ guó rén?",
+   "ar": "وأنا كمان. إنت من أي بلد؟",
+   "bytes": 26688
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "zh-a1-day06-s08",
+   "zh": "我是埃及人，我住在开罗。",
+   "pinyin": "Wǒ shì Āijí rén, wǒ zhù zài Kāiluó.",
+   "ar": "أنا مصري وساكن في القاهرة",
+   "bytes": 30144
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "zh-a1-day06-s09",
+   "zh": "你多大？",
+   "pinyin": "Nǐ duō dà?",
+   "ar": "عمرك كام؟",
+   "bytes": 9984
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "zh-a1-day06-s10",
+   "zh": "我二十岁。你多大？",
+   "pinyin": "Wǒ èrshí suì. Nǐ duō dà?",
+   "ar": "عمري عشرين. وإنتي؟",
+   "bytes": 18432
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "zh-a1-day06-s11",
+   "zh": "我十九岁。",
+   "pinyin": "Wǒ shíjiǔ suì.",
+   "ar": "أنا عندي تسعتاشر سنة",
+   "bytes": 11712
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "zh-a1-day06-s12",
+   "zh": "你会说中文吗？",
+   "pinyin": "Nǐ huì shuō Zhōngwén ma?",
+   "ar": "بتعرفي تتكلمي صيني؟",
+   "bytes": 11712
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "zh-a1-day06-s13",
+   "zh": "会一点儿。我学习中文。",
+   "pinyin": "Huì yìdiǎnr. Wǒ xuéxí Zhōngwén.",
+   "ar": "شوية. بتعلم صيني",
+   "bytes": 23808
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "zh-a1-day06-s14",
+   "zh": "太好了！你家人住在这儿吗？",
+   "pinyin": "Tài hǎo le! Nǐ jiārén zhù zài zhèr ma?",
+   "ar": "حلو أوي! أهلك ساكنين هنا؟",
+   "bytes": 22848
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "zh-a1-day06-s15",
+   "zh": "是的，我妈妈和爸爸住在这儿。",
+   "pinyin": "Shì de, wǒ māma hé bàba zhù zài zhèr.",
+   "ar": "أيوه أمي وأبويا ساكنين هنا",
+   "bytes": 26112
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "zh-a1-day06-s16",
+   "zh": "你有哥哥吗？",
+   "pinyin": "Nǐ yǒu gēge ma?",
+   "ar": "عندك أخ كبير؟",
+   "bytes": 11904
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "zh-a1-day06-s17",
+   "zh": "有，我有一个哥哥。",
+   "pinyin": "Yǒu, wǒ yǒu yí ge gēge.",
+   "ar": "أيوه عندي أخ كبير",
+   "bytes": 15168
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "zh-a1-day06-s18",
+   "zh": "好的，明天见。",
+   "pinyin": "Hǎo de, míngtiān jiàn.",
+   "ar": "تمام نتقابل بكرة",
+   "bytes": 14784
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "zh-a1-day06-s19",
+   "zh": "明天见，再见！",
+   "pinyin": "Míngtiān jiàn, zàijiàn!",
+   "ar": "نتقابل بكرة مع السلامة",
+   "bytes": 15744
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "zh-a1-day06-s20",
+   "zh": "再见，莎拉！",
+   "pinyin": "Zàijiàn, Shālā!",
+   "ar": "مع السلامة سارة",
+   "bytes": 13632
+  }
+ ]
+}

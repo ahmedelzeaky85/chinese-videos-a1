@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "zh-a1-day05-s01",
+   "zh": "这是红色的书。",
+   "pinyin": "Zhè shì hóngsè de shū.",
+   "ar": "ده كتاب أحمر",
+   "bytes": 15168
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "zh-a1-day05-s02",
+   "zh": "我的包是黑色的。",
+   "pinyin": "Wǒ de bāo shì hēisè de.",
+   "ar": "شنطتي سودا",
+   "bytes": 18048
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "zh-a1-day05-s03",
+   "zh": "那是什么？",
+   "pinyin": "Nà shì shénme?",
+   "ar": "ده إيه؟",
+   "bytes": 9408
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "zh-a1-day05-s04",
+   "zh": "这是我的手机。",
+   "pinyin": "Zhè shì wǒ de shǒujī.",
+   "ar": "ده موبايلي",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "zh-a1-day05-s05",
+   "zh": "桌子上有一杯水。",
+   "pinyin": "Zhuōzi shàng yǒu yì bēi shuǐ.",
+   "ar": "على الترابيزة كوباية ميه",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "zh-a1-day05-s06",
+   "zh": "我喜欢蓝色。",
+   "pinyin": "Wǒ xǐhuan lánsè.",
+   "ar": "بحب الأزرق",
+   "bytes": 14208
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "zh-a1-day05-s07",
+   "zh": "这支笔是白色的。",
+   "pinyin": "Zhè zhī bǐ shì báisè de.",
+   "ar": "القلم ده أبيض",
+   "bytes": 16128
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "zh-a1-day05-s08",
+   "zh": "你的车是什么颜色？",
+   "pinyin": "Nǐ de chē shì shénme yánsè?",
+   "ar": "عربيتك لونها إيه؟",
+   "bytes": 15552
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "zh-a1-day05-s09",
+   "zh": "我的车是绿色的。",
+   "pinyin": "Wǒ de chē shì lǜsè de.",
+   "ar": "عربيتي خضرا",
+   "bytes": 16512
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "zh-a1-day05-s10",
+   "zh": "那个黄色的杯子是我的。",
+   "pinyin": "Nàge huángsè de bēizi shì wǒ de.",
+   "ar": "الكوباية الصفرا دي بتاعتي",
+   "bytes": 19008
+  }
+ ]
+}
