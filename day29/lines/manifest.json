@@ -1,0 +1,98 @@
+{
+ "level": "a1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "zh-a1-day29-s01",
+   "zh": "你好，我叫艾哈迈德。",
+   "pinyin": "Nǐ hǎo, wǒ jiào Àihāimàidé.",
+   "ar": "مرحباً اسمي أحمد",
+   "bytes": 18432
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "zh-a1-day29-s02",
+   "zh": "我是埃及人，住在开罗。",
+   "pinyin": "Wǒ shì Āijí rén, zhù zài Kāiluó.",
+   "ar": "أنا مصري وساكن في القاهرة",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "zh-a1-day29-s03",
+   "zh": "我学习中文三个月了。",
+   "pinyin": "Wǒ xuéxí Zhōngwén sān ge yuè le.",
+   "ar": "بتعلم صيني من تلات شهور",
+   "bytes": 20544
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "zh-a1-day29-s04",
+   "zh": "这个多少钱？",
+   "pinyin": "Zhège duōshao qián?",
+   "ar": "ده بكام؟",
+   "bytes": 10752
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "zh-a1-day29-s05",
+   "zh": "现在几点？",
+   "pinyin": "Xiànzài jǐ diǎn?",
+   "ar": "الساعة كام دلوقتي؟",
+   "bytes": 12288
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "zh-a1-day29-s06",
+   "zh": "我喜欢喝茶，不喜欢喝咖啡。",
+   "pinyin": "Wǒ xǐhuan hē chá, bù xǐhuan hē kāfēi.",
+   "ar": "بحب الشاي ومبحبش القهوة",
+   "bytes": 22848
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "zh-a1-day29-s07",
+   "zh": "请问，地铁站在哪儿？",
+   "pinyin": "Qǐngwèn, dìtiězhàn zài nǎr?",
+   "ar": "لو سمحت محطة المترو فين؟",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "zh-a1-day29-s08",
+   "zh": "今天天气很好，我们出去玩吧！",
+   "pinyin": "Jīntiān tiānqì hěn hǎo, wǒmen chūqù wán ba!",
+   "ar": "الجو حلو النهارده يلا نخرج!",
+   "bytes": 20928
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "zh-a1-day29-s09",
+   "zh": "我觉得学中文很有意思。",
+   "pinyin": "Wǒ juéde xué Zhōngwén hěn yǒuyìsi.",
+   "ar": "أنا شايف تعلم الصيني ممتع",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "zh-a1-day29-s10",
+   "zh": "谢谢你，明天见！",
+   "pinyin": "Xièxie nǐ, míngtiān jiàn!",
+   "ar": "شكراً ليك نتقابل بكرة!",
+   "bytes": 16128
+  }
+ ]
+}
