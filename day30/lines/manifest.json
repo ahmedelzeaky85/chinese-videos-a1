@@ -1,0 +1,1160 @@
+{
+ "level": "a1",
+ "day": 30,
+ "count": 128,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "zh-a1-day30r-001",
+   "zh": "欢迎来到本级别的大复习。",
+   "pinyin": "Huānyíng láidào běn jíbié de dà fùxí.",
+   "ar": "أهلاً بيك في المراجعة الكبيرة للمستوى",
+   "bytes": 24768
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "zh-a1-day30r-002",
+   "zh": "我们一起复习每天最重要的句子。",
+   "pinyin": "Wǒmen yìqǐ fùxí měitiān zuì zhòngyào de jùzi.",
+   "ar": "هنراجع مع بعض أهم جمل كل يوم",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "zh-a1-day30r-003",
+   "zh": "第一天：问候。",
+   "pinyin": "Dì 1 tiān.",
+   "ar": "اليوم 1 : التحيات والتعارف",
+   "bytes": 17664
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "zh-a1-day30r-004",
+   "zh": "早上好！",
+   "pinyin": "Zǎoshang hǎo!",
+   "ar": "صباح الخير",
+   "bytes": 7872
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "zh-a1-day30r-005",
+   "zh": "你呢？",
+   "pinyin": "Nǐ ne?",
+   "ar": "وإنت؟",
+   "bytes": 8064
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "zh-a1-day30r-006",
+   "zh": "很高兴认识你！",
+   "pinyin": "Hěn gāoxìng rènshi nǐ!",
+   "ar": "تشرفت بمعرفتك",
+   "bytes": 12672
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "zh-a1-day30r-007",
+   "zh": "你好吗？",
+   "pinyin": "Nǐ hǎo ma?",
+   "ar": "إزيك؟",
+   "bytes": 9984
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "zh-a1-day30r-008",
+   "zh": "第二天：介绍自己。",
+   "pinyin": "Dì 2 tiān.",
+   "ar": "اليوم 2 : التعريف بالنفس",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "zh-a1-day30r-009",
+   "zh": "我是埃及人。",
+   "pinyin": "Wǒ shì Āijí rén.",
+   "ar": "أنا مصري",
+   "bytes": 14784
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "zh-a1-day30r-010",
+   "zh": "你多大？",
+   "pinyin": "Nǐ duō dà?",
+   "ar": "عمرك كام؟",
+   "bytes": 9984
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "zh-a1-day30r-011",
+   "zh": "你会说英语吗？",
+   "pinyin": "Nǐ huì shuō Yīngyǔ ma?",
+   "ar": "بتعرف تتكلم إنجليزي؟",
+   "bytes": 16128
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "zh-a1-day30r-012",
+   "zh": "我住在开罗。",
+   "pinyin": "Wǒ zhù zài Kāiluó.",
+   "ar": "أنا ساكن في القاهرة",
+   "bytes": 13248
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "zh-a1-day30r-013",
+   "zh": "第三天：家人。",
+   "pinyin": "Dì 3 tiān.",
+   "ar": "اليوم 3 : الأسرة",
+   "bytes": 19584
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "zh-a1-day30r-014",
+   "zh": "这是我爸爸。",
+   "pinyin": "Zhè shì wǒ bàba.",
+   "ar": "ده أبويا",
+   "bytes": 11904
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "zh-a1-day30r-015",
+   "zh": "那是我爷爷。",
+   "pinyin": "Nà shì wǒ yéye.",
+   "ar": "ده جدي",
+   "bytes": 13632
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "zh-a1-day30r-016",
+   "zh": "你有孩子吗？",
+   "pinyin": "Nǐ yǒu háizi ma?",
+   "ar": "عندك أولاد؟",
+   "bytes": 11904
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "zh-a1-day30r-017",
+   "zh": "我有一个妹妹。",
+   "pinyin": "Wǒ yǒu yí ge mèimei.",
+   "ar": "عندي أخت صغيرة",
+   "bytes": 13824
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "zh-a1-day30r-018",
+   "zh": "第四天：数字。",
+   "pinyin": "Dì 4 tiān.",
+   "ar": "اليوم 4 : الأرقام",
+   "bytes": 18432
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "zh-a1-day30r-019",
+   "zh": "这个五块钱。",
+   "pinyin": "Zhège wǔ kuài qián.",
+   "ar": "ده بخمسة يوان",
+   "bytes": 11712
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "zh-a1-day30r-020",
+   "zh": "我要三本书。",
+   "pinyin": "Wǒ yào sān běn shū.",
+   "ar": "عايز تلات كتب",
+   "bytes": 13632
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "zh-a1-day30r-021",
+   "zh": "我有一百块钱。",
+   "pinyin": "Wǒ yǒu yìbǎi kuài qián.",
+   "ar": "معايا مية يوان",
+   "bytes": 14208
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "zh-a1-day30r-022",
+   "zh": "现在十点。",
+   "pinyin": "Xiànzài shí diǎn.",
+   "ar": "الساعة عشرة دلوقتي",
+   "bytes": 11904
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "zh-a1-day30r-023",
+   "zh": "第五天：颜色和东西。",
+   "pinyin": "Dì 5 tiān.",
+   "ar": "اليوم 5 : الألوان والأشياء",
+   "bytes": 25152
+  },
+  {
+   "line": 24,
+   "file": "day30-line024.mp3",
+   "sentence_id": "zh-a1-day30r-024",
+   "zh": "我的包是黑色的。",
+   "pinyin": "Wǒ de bāo shì hēisè de.",
+   "ar": "شنطتي سودا",
+   "bytes": 15744
+  },
+  {
+   "line": 25,
+   "file": "day30-line025.mp3",
+   "sentence_id": "zh-a1-day30r-025",
+   "zh": "我喜欢蓝色。",
+   "pinyin": "Wǒ xǐhuan lánsè.",
+   "ar": "بحب الأزرق",
+   "bytes": 17088
+  },
+  {
+   "line": 26,
+   "file": "day30-line026.mp3",
+   "sentence_id": "zh-a1-day30r-026",
+   "zh": "我的车是绿色的。",
+   "pinyin": "Wǒ de chē shì lǜsè de.",
+   "ar": "عربيتي خضرا",
+   "bytes": 17472
+  },
+  {
+   "line": 27,
+   "file": "day30-line027.mp3",
+   "sentence_id": "zh-a1-day30r-027",
+   "zh": "这是我的手机。",
+   "pinyin": "Zhè shì wǒ de shǒujī.",
+   "ar": "ده موبايلي",
+   "bytes": 12864
+  },
+  {
+   "line": 28,
+   "file": "day30-line028.mp3",
+   "sentence_id": "zh-a1-day30r-028",
+   "zh": "第七天：星期。",
+   "pinyin": "Dì 7 tiān.",
+   "ar": "اليوم 7 : أيام الأسبوع",
+   "bytes": 21312
+  },
+  {
+   "line": 29,
+   "file": "day30-line029.mp3",
+   "sentence_id": "zh-a1-day30r-029",
+   "zh": "明天星期二。",
+   "pinyin": "Míngtiān xīngqī'èr.",
+   "ar": "بكرة التلات",
+   "bytes": 15744
+  },
+  {
+   "line": 30,
+   "file": "day30-line030.mp3",
+   "sentence_id": "zh-a1-day30r-030",
+   "zh": "星期五我休息。",
+   "pinyin": "Xīngqīwǔ wǒ xiūxi.",
+   "ar": "الجمعة باخد إجازة",
+   "bytes": 15168
+  },
+  {
+   "line": 31,
+   "file": "day30-line031.mp3",
+   "sentence_id": "zh-a1-day30r-031",
+   "zh": "我星期四有空。",
+   "pinyin": "Wǒ xīngqīsì yǒu kòng.",
+   "ar": "أنا فاضي يوم الخميس",
+   "bytes": 14592
+  },
+  {
+   "line": 32,
+   "file": "day30-line032.mp3",
+   "sentence_id": "zh-a1-day30r-032",
+   "zh": "今天星期几？",
+   "pinyin": "Jīntiān xīngqī jǐ?",
+   "ar": "النهارده أنهي يوم؟",
+   "bytes": 13632
+  },
+  {
+   "line": 33,
+   "file": "day30-line033.mp3",
+   "sentence_id": "zh-a1-day30r-033",
+   "zh": "第八天：时间。",
+   "pinyin": "Dì 8 tiān.",
+   "ar": "اليوم 8 : الساعة",
+   "bytes": 20352
+  },
+  {
+   "line": 34,
+   "file": "day30-line034.mp3",
+   "sentence_id": "zh-a1-day30r-034",
+   "zh": "现在八点。",
+   "pinyin": "Xiànzài bā diǎn.",
+   "ar": "الساعة تمانية دلوقتي",
+   "bytes": 12288
+  },
+  {
+   "line": 35,
+   "file": "day30-line035.mp3",
+   "sentence_id": "zh-a1-day30r-035",
+   "zh": "我八点去上班。",
+   "pinyin": "Wǒ bā diǎn qù shàngbān.",
+   "ar": "بروح الشغل الساعة تمانية",
+   "bytes": 17664
+  },
+  {
+   "line": 36,
+   "file": "day30-line036.mp3",
+   "sentence_id": "zh-a1-day30r-036",
+   "zh": "现在太晚了。",
+   "pinyin": "Xiànzài tài wǎn le.",
+   "ar": "الوقت متأخر أوي دلوقتي",
+   "bytes": 13824
+  },
+  {
+   "line": 37,
+   "file": "day30-line037.mp3",
+   "sentence_id": "zh-a1-day30r-037",
+   "zh": "现在九点十分。",
+   "pinyin": "Xiànzài jiǔ diǎn shí fēn.",
+   "ar": "الساعة تسعة وعشرة",
+   "bytes": 17664
+  },
+  {
+   "line": 38,
+   "file": "day30-line038.mp3",
+   "sentence_id": "zh-a1-day30r-038",
+   "zh": "第九天：吃和喝。",
+   "pinyin": "Dì 9 tiān.",
+   "ar": "اليوم 9 : الأكل والشرب",
+   "bytes": 23424
+  },
+  {
+   "line": 39,
+   "file": "day30-line039.mp3",
+   "sentence_id": "zh-a1-day30r-039",
+   "zh": "我喜欢喝茶。",
+   "pinyin": "Wǒ xǐhuan hē chá.",
+   "ar": "بحب أشرب شاي",
+   "bytes": 13824
+  },
+  {
+   "line": 40,
+   "file": "day30-line040.mp3",
+   "sentence_id": "zh-a1-day30r-040",
+   "zh": "这个很好吃。",
+   "pinyin": "Zhège hěn hǎochī.",
+   "ar": "ده طعمه حلو أوي",
+   "bytes": 13824
+  },
+  {
+   "line": 41,
+   "file": "day30-line041.mp3",
+   "sentence_id": "zh-a1-day30r-041",
+   "zh": "我饿了。",
+   "pinyin": "Wǒ è le.",
+   "ar": "أنا جعان",
+   "bytes": 10368
+  },
+  {
+   "line": 42,
+   "file": "day30-line042.mp3",
+   "sentence_id": "zh-a1-day30r-042",
+   "zh": "我吃米饭和鸡肉。",
+   "pinyin": "Wǒ chī mǐfàn hé jīròu.",
+   "ar": "باكل رز وفراخ",
+   "bytes": 19008
+  },
+  {
+   "line": 43,
+   "file": "day30-line043.mp3",
+   "sentence_id": "zh-a1-day30r-043",
+   "zh": "第十天：在餐厅。",
+   "pinyin": "Dì 10 tiān.",
+   "ar": "اليوم 10 : في المطعم",
+   "bytes": 16704
+  },
+  {
+   "line": 44,
+   "file": "day30-line044.mp3",
+   "sentence_id": "zh-a1-day30r-044",
+   "zh": "我要这个。",
+   "pinyin": "Wǒ yào zhège.",
+   "ar": "عايز ده",
+   "bytes": 10368
+  },
+  {
+   "line": 45,
+   "file": "day30-line045.mp3",
+   "sentence_id": "zh-a1-day30r-045",
+   "zh": "请再来一杯水。",
+   "pinyin": "Qǐng zài lái yì bēi shuǐ.",
+   "ar": "من فضلك كوباية ميه كمان",
+   "bytes": 13824
+  },
+  {
+   "line": 46,
+   "file": "day30-line046.mp3",
+   "sentence_id": "zh-a1-day30r-046",
+   "zh": "一共多少钱？",
+   "pinyin": "Yígòng duōshao qián?",
+   "ar": "الإجمالي كام؟",
+   "bytes": 11904
+  },
+  {
+   "line": 47,
+   "file": "day30-line047.mp3",
+   "sentence_id": "zh-a1-day30r-047",
+   "zh": "我要一碗面条。",
+   "pinyin": "Wǒ yào yì wǎn miàntiáo.",
+   "ar": "عايز طبق نودلز",
+   "bytes": 14784
+  },
+  {
+   "line": 48,
+   "file": "day30-line048.mp3",
+   "sentence_id": "zh-a1-day30r-048",
+   "zh": "第十一天：买东西。",
+   "pinyin": "Dì 11 tiān.",
+   "ar": "اليوم 11 : التسوق",
+   "bytes": 20928
+  },
+  {
+   "line": 49,
+   "file": "day30-line049.mp3",
+   "sentence_id": "zh-a1-day30r-049",
+   "zh": "太贵了！",
+   "pinyin": "Tài guì le!",
+   "ar": "غالي أوي!",
+   "bytes": 14208
+  },
+  {
+   "line": 50,
+   "file": "day30-line050.mp3",
+   "sentence_id": "zh-a1-day30r-050",
+   "zh": "我可以试一下吗？",
+   "pinyin": "Wǒ kěyǐ shì yíxià ma?",
+   "ar": "ينفع أجرب؟",
+   "bytes": 12864
+  },
+  {
+   "line": 51,
+   "file": "day30-line051.mp3",
+   "sentence_id": "zh-a1-day30r-051",
+   "zh": "我买两个。",
+   "pinyin": "Wǒ mǎi liǎng ge.",
+   "ar": "هشتري اتنين",
+   "bytes": 12672
+  },
+  {
+   "line": 52,
+   "file": "day30-line052.mp3",
+   "sentence_id": "zh-a1-day30r-052",
+   "zh": "我要这个。",
+   "pinyin": "Wǒ yào zhège.",
+   "ar": "هاخد ده",
+   "bytes": 10368
+  },
+  {
+   "line": 53,
+   "file": "day30-line053.mp3",
+   "sentence_id": "zh-a1-day30r-053",
+   "zh": "第十三天：家。",
+   "pinyin": "Dì 13 tiān.",
+   "ar": "اليوم 13 : البيت",
+   "bytes": 20352
+  },
+  {
+   "line": 54,
+   "file": "day30-line054.mp3",
+   "sentence_id": "zh-a1-day30r-054",
+   "zh": "我家有三个房间。",
+   "pinyin": "Wǒ jiā yǒu sān ge fángjiān.",
+   "ar": "بيتي فيه تلات أوض",
+   "bytes": 15744
+  },
+  {
+   "line": 55,
+   "file": "day30-line055.mp3",
+   "sentence_id": "zh-a1-day30r-055",
+   "zh": "洗手间在哪儿？",
+   "pinyin": "Xǐshǒujiān zài nǎr?",
+   "ar": "الحمام فين؟",
+   "bytes": 13248
+  },
+  {
+   "line": 56,
+   "file": "day30-line056.mp3",
+   "sentence_id": "zh-a1-day30r-056",
+   "zh": "我家有一个小花园。",
+   "pinyin": "Wǒ jiā yǒu yí ge xiǎo huāyuán.",
+   "ar": "في بيتي جنينة صغيرة",
+   "bytes": 18048
+  },
+  {
+   "line": 57,
+   "file": "day30-line057.mp3",
+   "sentence_id": "zh-a1-day30r-057",
+   "zh": "厨房在这儿。",
+   "pinyin": "Chúfáng zài zhèr.",
+   "ar": "المطبخ هنا",
+   "bytes": 13632
+  },
+  {
+   "line": 58,
+   "file": "day30-line058.mp3",
+   "sentence_id": "zh-a1-day30r-058",
+   "zh": "第十四天：我的一天。",
+   "pinyin": "Dì 14 tiān.",
+   "ar": "اليوم 14 : يومي",
+   "bytes": 22848
+  },
+  {
+   "line": 59,
+   "file": "day30-line059.mp3",
+   "sentence_id": "zh-a1-day30r-059",
+   "zh": "我先洗脸，然后刷牙。",
+   "pinyin": "Wǒ xiān xǐliǎn, ránhòu shuāyá.",
+   "ar": "بغسل وشي الأول وبعدين أغسل سناني",
+   "bytes": 21888
+  },
+  {
+   "line": 60,
+   "file": "day30-line060.mp3",
+   "sentence_id": "zh-a1-day30r-060",
+   "zh": "下午我学习中文。",
+   "pinyin": "Xiàwǔ wǒ xuéxí Zhōngwén.",
+   "ar": "بعد الضهر بتعلم صيني",
+   "bytes": 18048
+  },
+  {
+   "line": 61,
+   "file": "day30-line061.mp3",
+   "sentence_id": "zh-a1-day30r-061",
+   "zh": "我十一点睡觉。",
+   "pinyin": "Wǒ shíyī diǎn shuìjiào.",
+   "ar": "بنام الساعة حداشر",
+   "bytes": 16704
+  },
+  {
+   "line": 62,
+   "file": "day30-line062.mp3",
+   "sentence_id": "zh-a1-day30r-062",
+   "zh": "我八点去上班。",
+   "pinyin": "Wǒ bā diǎn qù shàngbān.",
+   "ar": "بروح الشغل الساعة تمانية",
+   "bytes": 14592
+  },
+  {
+   "line": 63,
+   "file": "day30-line063.mp3",
+   "sentence_id": "zh-a1-day30r-063",
+   "zh": "第十五天：交通。",
+   "pinyin": "Dì 15 tiān.",
+   "ar": "اليوم 15 : المواصلات",
+   "bytes": 19008
+  },
+  {
+   "line": 64,
+   "file": "day30-line064.mp3",
+   "sentence_id": "zh-a1-day30r-064",
+   "zh": "公共汽车站在哪儿？",
+   "pinyin": "Gōnggòng qìchē zhàn zài nǎr?",
+   "ar": "موقف الأتوبيس فين؟",
+   "bytes": 17088
+  },
+  {
+   "line": 65,
+   "file": "day30-line065.mp3",
+   "sentence_id": "zh-a1-day30r-065",
+   "zh": "坐出租车要多少钱？",
+   "pinyin": "Zuò chūzūchē yào duōshao qián?",
+   "ar": "التاكسي هيكلف كام؟",
+   "bytes": 20928
+  },
+  {
+   "line": 66,
+   "file": "day30-line066.mp3",
+   "sentence_id": "zh-a1-day30r-066",
+   "zh": "请在这儿停车。",
+   "pinyin": "Qǐng zài zhèr tíngchē.",
+   "ar": "من فضلك وقف هنا",
+   "bytes": 11904
+  },
+  {
+   "line": 67,
+   "file": "day30-line067.mp3",
+   "sentence_id": "zh-a1-day30r-067",
+   "zh": "去火车站怎么走？",
+   "pinyin": "Qù huǒchēzhàn zěnme zǒu?",
+   "ar": "إزاي أروح محطة القطر؟",
+   "bytes": 14592
+  },
+  {
+   "line": 68,
+   "file": "day30-line068.mp3",
+   "sentence_id": "zh-a1-day30r-068",
+   "zh": "第十六天：天气。",
+   "pinyin": "Dì 16 tiān.",
+   "ar": "اليوم 16 : الطقس",
+   "bytes": 21504
+  },
+  {
+   "line": 69,
+   "file": "day30-line069.mp3",
+   "sentence_id": "zh-a1-day30r-069",
+   "zh": "今天很热。",
+   "pinyin": "Jīntiān hěn rè.",
+   "ar": "النهارده حر",
+   "bytes": 14592
+  },
+  {
+   "line": 70,
+   "file": "day30-line070.mp3",
+   "sentence_id": "zh-a1-day30r-070",
+   "zh": "今天有风。",
+   "pinyin": "Jīntiān yǒu fēng.",
+   "ar": "النهارده فيه هوا",
+   "bytes": 13824
+  },
+  {
+   "line": 71,
+   "file": "day30-line071.mp3",
+   "sentence_id": "zh-a1-day30r-071",
+   "zh": "我喜欢春天。",
+   "pinyin": "Wǒ xǐhuan chūntiān.",
+   "ar": "بحب الربيع",
+   "bytes": 13248
+  },
+  {
+   "line": 72,
+   "file": "day30-line072.mp3",
+   "sentence_id": "zh-a1-day30r-072",
+   "zh": "外面在下雨。",
+   "pinyin": "Wàimiàn zài xiàyǔ.",
+   "ar": "برا بتمطر",
+   "bytes": 13248
+  },
+  {
+   "line": 73,
+   "file": "day30-line073.mp3",
+   "sentence_id": "zh-a1-day30r-073",
+   "zh": "第十七天：看医生。",
+   "pinyin": "Dì 17 tiān.",
+   "ar": "اليوم 17 : عند الدكتور",
+   "bytes": 22848
+  },
+  {
+   "line": 74,
+   "file": "day30-line074.mp3",
+   "sentence_id": "zh-a1-day30r-074",
+   "zh": "我头疼。",
+   "pinyin": "Wǒ tóu téng.",
+   "ar": "عندي صداع",
+   "bytes": 12288
+  },
+  {
+   "line": 75,
+   "file": "day30-line075.mp3",
+   "sentence_id": "zh-a1-day30r-075",
+   "zh": "我需要看医生。",
+   "pinyin": "Wǒ xūyào kàn yīshēng.",
+   "ar": "محتاج أروح للدكتور",
+   "bytes": 14592
+  },
+  {
+   "line": 76,
+   "file": "day30-line076.mp3",
+   "sentence_id": "zh-a1-day30r-076",
+   "zh": "一天吃三次。",
+   "pinyin": "Yì tiān chī sān cì.",
+   "ar": "خده تلات مرات في اليوم",
+   "bytes": 16128
+  },
+  {
+   "line": 77,
+   "file": "day30-line077.mp3",
+   "sentence_id": "zh-a1-day30r-077",
+   "zh": "我发烧了。",
+   "pinyin": "Wǒ fāshāo le.",
+   "ar": "عندي سخونية",
+   "bytes": 13632
+  },
+  {
+   "line": 78,
+   "file": "day30-line078.mp3",
+   "sentence_id": "zh-a1-day30r-078",
+   "zh": "第十九天：爱好。",
+   "pinyin": "Dì 19 tiān.",
+   "ar": "اليوم 19 : الهوايات",
+   "bytes": 20928
+  },
+  {
+   "line": 79,
+   "file": "day30-line079.mp3",
+   "sentence_id": "zh-a1-day30r-079",
+   "zh": "我喜欢踢足球。",
+   "pinyin": "Wǒ xǐhuan tī zúqiú.",
+   "ar": "بحب ألعب كورة",
+   "bytes": 14784
+  },
+  {
+   "line": 80,
+   "file": "day30-line080.mp3",
+   "sentence_id": "zh-a1-day30r-080",
+   "zh": "我也喜欢看电影。",
+   "pinyin": "Wǒ yě xǐhuan kàn diànyǐng.",
+   "ar": "أنا كمان بحب أتفرج على أفلام",
+   "bytes": 15744
+  },
+  {
+   "line": 81,
+   "file": "day30-line081.mp3",
+   "sentence_id": "zh-a1-day30r-081",
+   "zh": "我不喜欢做饭。",
+   "pinyin": "Wǒ bù xǐhuan zuòfàn.",
+   "ar": "مبحبش أطبخ",
+   "bytes": 15168
+  },
+  {
+   "line": 82,
+   "file": "day30-line082.mp3",
+   "sentence_id": "zh-a1-day30r-082",
+   "zh": "我喜欢听音乐。",
+   "pinyin": "Wǒ xǐhuan tīng yīnyuè.",
+   "ar": "بحب أسمع موسيقى",
+   "bytes": 18624
+  },
+  {
+   "line": 83,
+   "file": "day30-line083.mp3",
+   "sentence_id": "zh-a1-day30r-083",
+   "zh": "第二十天：工作。",
+   "pinyin": "Dì 20 tiān.",
+   "ar": "اليوم 20 : الشغل",
+   "bytes": 20544
+  },
+  {
+   "line": 84,
+   "file": "day30-line084.mp3",
+   "sentence_id": "zh-a1-day30r-084",
+   "zh": "我是老师。",
+   "pinyin": "Wǒ shì lǎoshī.",
+   "ar": "أنا مدرس",
+   "bytes": 12672
+  },
+  {
+   "line": 85,
+   "file": "day30-line085.mp3",
+   "sentence_id": "zh-a1-day30r-085",
+   "zh": "我的公司在市中心。",
+   "pinyin": "Wǒ de gōngsī zài shì zhōngxīn.",
+   "ar": "شركتي في وسط البلد",
+   "bytes": 18624
+  },
+  {
+   "line": 86,
+   "file": "day30-line086.mp3",
+   "sentence_id": "zh-a1-day30r-086",
+   "zh": "我的同事很好。",
+   "pinyin": "Wǒ de tóngshì hěn hǎo.",
+   "ar": "زمايلي كويسين",
+   "bytes": 16128
+  },
+  {
+   "line": 87,
+   "file": "day30-line087.mp3",
+   "sentence_id": "zh-a1-day30r-087",
+   "zh": "他是工程师。",
+   "pinyin": "Tā shì gōngchéngshī.",
+   "ar": "هو مهندس",
+   "bytes": 15552
+  },
+  {
+   "line": 88,
+   "file": "day30-line088.mp3",
+   "sentence_id": "zh-a1-day30r-088",
+   "zh": "第二十一天：提问。",
+   "pinyin": "Dì 21 tiān.",
+   "ar": "اليوم 21 : طرح الأسئلة",
+   "bytes": 22272
+  },
+  {
+   "line": 89,
+   "file": "day30-line089.mp3",
+   "sentence_id": "zh-a1-day30r-089",
+   "zh": "你是谁？",
+   "pinyin": "Nǐ shì shéi?",
+   "ar": "إنت مين؟",
+   "bytes": 11328
+  },
+  {
+   "line": 90,
+   "file": "day30-line090.mp3",
+   "sentence_id": "zh-a1-day30r-090",
+   "zh": "你怎么去？",
+   "pinyin": "Nǐ zěnme qù?",
+   "ar": "هتروح إزاي؟",
+   "bytes": 12288
+  },
+  {
+   "line": 91,
+   "file": "day30-line091.mp3",
+   "sentence_id": "zh-a1-day30r-091",
+   "zh": "哪个是你的？",
+   "pinyin": "Nǎge shì nǐ de?",
+   "ar": "أنهي واحد بتاعك؟",
+   "bytes": 12864
+  },
+  {
+   "line": 92,
+   "file": "day30-line092.mp3",
+   "sentence_id": "zh-a1-day30r-092",
+   "zh": "你什么时候来？",
+   "pinyin": "Nǐ shénme shíhou lái?",
+   "ar": "هتيجي إمتى؟",
+   "bytes": 15744
+  },
+  {
+   "line": 93,
+   "file": "day30-line093.mp3",
+   "sentence_id": "zh-a1-day30r-093",
+   "zh": "第二十二天：常用动词。",
+   "pinyin": "Dì 22 tiān.",
+   "ar": "اليوم 22 : أهم الأفعال",
+   "bytes": 27072
+  },
+  {
+   "line": 94,
+   "file": "day30-line094.mp3",
+   "sentence_id": "zh-a1-day30r-094",
+   "zh": "我来这儿。",
+   "pinyin": "Wǒ lái zhèr.",
+   "ar": "أنا جاي هنا",
+   "bytes": 9408
+  },
+  {
+   "line": 95,
+   "file": "day30-line095.mp3",
+   "sentence_id": "zh-a1-day30r-095",
+   "zh": "我写字。",
+   "pinyin": "Wǒ xiě zì.",
+   "ar": "بكتب",
+   "bytes": 11904
+  },
+  {
+   "line": 96,
+   "file": "day30-line096.mp3",
+   "sentence_id": "zh-a1-day30r-096",
+   "zh": "我买东西。",
+   "pinyin": "Wǒ mǎi dōngxi.",
+   "ar": "بشتري حاجات",
+   "bytes": 11328
+  },
+  {
+   "line": 97,
+   "file": "day30-line097.mp3",
+   "sentence_id": "zh-a1-day30r-097",
+   "zh": "我听音乐。",
+   "pinyin": "Wǒ tīng yīnyuè.",
+   "ar": "بسمع موسيقى",
+   "bytes": 11712
+  },
+  {
+   "line": 98,
+   "file": "day30-line098.mp3",
+   "sentence_id": "zh-a1-day30r-098",
+   "zh": "第二十三天：否定。",
+   "pinyin": "Dì 23 tiān.",
+   "ar": "اليوم 23 : النفي",
+   "bytes": 23424
+  },
+  {
+   "line": 99,
+   "file": "day30-line099.mp3",
+   "sentence_id": "zh-a1-day30r-099",
+   "zh": "我不喝咖啡。",
+   "pinyin": "Wǒ bù hē kāfēi.",
+   "ar": "مبشربش قهوة",
+   "bytes": 11328
+  },
+  {
+   "line": 100,
+   "file": "day30-line100.mp3",
+   "sentence_id": "zh-a1-day30r-100",
+   "zh": "我没有时间。",
+   "pinyin": "Wǒ méiyǒu shíjiān.",
+   "ar": "معنديش وقت",
+   "bytes": 11712
+  },
+  {
+   "line": 101,
+   "file": "day30-line101.mp3",
+   "sentence_id": "zh-a1-day30r-101",
+   "zh": "我不会开车。",
+   "pinyin": "Wǒ bú huì kāichē.",
+   "ar": "مبعرفش أسوق",
+   "bytes": 17088
+  },
+  {
+   "line": 102,
+   "file": "day30-line102.mp3",
+   "sentence_id": "zh-a1-day30r-102",
+   "zh": "他今天不来。",
+   "pinyin": "Tā jīntiān bù lái.",
+   "ar": "هو مش جاي النهارده",
+   "bytes": 14592
+  },
+  {
+   "line": 103,
+   "file": "day30-line103.mp3",
+   "sentence_id": "zh-a1-day30r-103",
+   "zh": "第二十五天：在城市里。",
+   "pinyin": "Dì 25 tiān.",
+   "ar": "اليوم 25 : في المدينة",
+   "bytes": 23808
+  },
+  {
+   "line": 104,
+   "file": "day30-line104.mp3",
+   "sentence_id": "zh-a1-day30r-104",
+   "zh": "银行在超市旁边。",
+   "pinyin": "Yínháng zài chāoshì pángbiān.",
+   "ar": "البنك جنب السوبر ماركت",
+   "bytes": 20352
+  },
+  {
+   "line": 105,
+   "file": "day30-line105.mp3",
+   "sentence_id": "zh-a1-day30r-105",
+   "zh": "邮局离这儿很近。",
+   "pinyin": "Yóujú lí zhèr hěn jìn.",
+   "ar": "مكتب البريد قريب من هنا",
+   "bytes": 16512
+  },
+  {
+   "line": 106,
+   "file": "day30-line106.mp3",
+   "sentence_id": "zh-a1-day30r-106",
+   "zh": "我们去博物馆吧！",
+   "pinyin": "Wǒmen qù bówùguǎn ba!",
+   "ar": "يلا نروح المتحف!",
+   "bytes": 16512
+  },
+  {
+   "line": 107,
+   "file": "day30-line107.mp3",
+   "sentence_id": "zh-a1-day30r-107",
+   "zh": "附近有咖啡店吗？",
+   "pinyin": "Fùjìn yǒu kāfēidiàn ma?",
+   "ar": "فيه كافيه قريب؟",
+   "bytes": 15552
+  },
+  {
+   "line": 108,
+   "file": "day30-line108.mp3",
+   "sentence_id": "zh-a1-day30r-108",
+   "zh": "第二十六天：衣服。",
+   "pinyin": "Dì 26 tiān.",
+   "ar": "اليوم 26 : الملابس",
+   "bytes": 22848
+  },
+  {
+   "line": 109,
+   "file": "day30-line109.mp3",
+   "sentence_id": "zh-a1-day30r-109",
+   "zh": "这条裤子很漂亮。",
+   "pinyin": "Zhè tiáo kùzi hěn piàoliang.",
+   "ar": "البنطلون ده حلو",
+   "bytes": 14208
+  },
+  {
+   "line": 110,
+   "file": "day30-line110.mp3",
+   "sentence_id": "zh-a1-day30r-110",
+   "zh": "我喜欢这双鞋。",
+   "pinyin": "Wǒ xǐhuan zhè shuāng xié.",
+   "ar": "بحب الجزمة دي",
+   "bytes": 14592
+  },
+  {
+   "line": 111,
+   "file": "day30-line111.mp3",
+   "sentence_id": "zh-a1-day30r-111",
+   "zh": "这件衣服多少钱？",
+   "pinyin": "Zhè jiàn yīfu duōshao qián?",
+   "ar": "الهدوم دي بكام؟",
+   "bytes": 15744
+  },
+  {
+   "line": 112,
+   "file": "day30-line112.mp3",
+   "sentence_id": "zh-a1-day30r-112",
+   "zh": "这件太小了。",
+   "pinyin": "Zhè jiàn tài xiǎo le.",
+   "ar": "ده صغير أوي",
+   "bytes": 15552
+  },
+  {
+   "line": 113,
+   "file": "day30-line113.mp3",
+   "sentence_id": "zh-a1-day30r-113",
+   "zh": "第二十七天：旅行。",
+   "pinyin": "Dì 27 tiān.",
+   "ar": "اليوم 27 : في السفر",
+   "bytes": 24192
+  },
+  {
+   "line": 114,
+   "file": "day30-line114.mp3",
+   "sentence_id": "zh-a1-day30r-114",
+   "zh": "我要订一张机票。",
+   "pinyin": "Wǒ yào dìng yì zhāng jīpiào.",
+   "ar": "عايز أحجز تذكرة طيارة",
+   "bytes": 14592
+  },
+  {
+   "line": 115,
+   "file": "day30-line115.mp3",
+   "sentence_id": "zh-a1-day30r-115",
+   "zh": "飞机几点起飞？",
+   "pinyin": "Fēijī jǐ diǎn qǐfēi?",
+   "ar": "الطيارة بتقلع الساعة كام؟",
+   "bytes": 15168
+  },
+  {
+   "line": 116,
+   "file": "day30-line116.mp3",
+   "sentence_id": "zh-a1-day30r-116",
+   "zh": "请帮我拍张照。",
+   "pinyin": "Qǐng bāng wǒ pāi zhāng zhào.",
+   "ar": "من فضلك صورني صورة",
+   "bytes": 12672
+  },
+  {
+   "line": 117,
+   "file": "day30-line117.mp3",
+   "sentence_id": "zh-a1-day30r-117",
+   "zh": "我订了一个房间。",
+   "pinyin": "Wǒ dìngle yí ge fángjiān.",
+   "ar": "حجزت أوضة",
+   "bytes": 17664
+  },
+  {
+   "line": 118,
+   "file": "day30-line118.mp3",
+   "sentence_id": "zh-a1-day30r-118",
+   "zh": "第二十八天：感受和看法。",
+   "pinyin": "Dì 28 tiān.",
+   "ar": "اليوم 28 : المشاعر والآراء",
+   "bytes": 31488
+  },
+  {
+   "line": 119,
+   "file": "day30-line119.mp3",
+   "sentence_id": "zh-a1-day30r-119",
+   "zh": "我今天很累。",
+   "pinyin": "Wǒ jīntiān hěn lèi.",
+   "ar": "أنا تعبان النهارده",
+   "bytes": 12288
+  },
+  {
+   "line": 120,
+   "file": "day30-line120.mp3",
+   "sentence_id": "zh-a1-day30r-120",
+   "zh": "我同意。",
+   "pinyin": "Wǒ tóngyì.",
+   "ar": "أنا موافق",
+   "bytes": 11328
+  },
+  {
+   "line": 121,
+   "file": "day30-line121.mp3",
+   "sentence_id": "zh-a1-day30r-121",
+   "zh": "我很喜欢这个主意。",
+   "pinyin": "Wǒ hěn xǐhuan zhège zhǔyi.",
+   "ar": "عجبتني الفكرة دي أوي",
+   "bytes": 15552
+  },
+  {
+   "line": 122,
+   "file": "day30-line122.mp3",
+   "sentence_id": "zh-a1-day30r-122",
+   "zh": "我觉得中文很有意思。",
+   "pinyin": "Wǒ juéde Zhōngwén hěn yǒuyìsi.",
+   "ar": "أنا شايف الصيني ممتع",
+   "bytes": 21888
+  },
+  {
+   "line": 123,
+   "file": "day30-line123.mp3",
+   "sentence_id": "zh-a1-day30r-123",
+   "zh": "第二十九天：A1 复习。",
+   "pinyin": "Dì 29 tiān.",
+   "ar": "اليوم 29 : مراجعة A1",
+   "bytes": 32448
+  },
+  {
+   "line": 124,
+   "file": "day30-line124.mp3",
+   "sentence_id": "zh-a1-day30r-124",
+   "zh": "我是埃及人，住在开罗。",
+   "pinyin": "Wǒ shì Āijí rén, zhù zài Kāiluó.",
+   "ar": "أنا مصري وساكن في القاهرة",
+   "bytes": 20544
+  },
+  {
+   "line": 125,
+   "file": "day30-line125.mp3",
+   "sentence_id": "zh-a1-day30r-125",
+   "zh": "我喜欢喝茶，不喜欢喝咖啡。",
+   "pinyin": "Wǒ xǐhuan hē chá, bù xǐhuan hē kāfēi.",
+   "ar": "بحب الشاي ومبحبش القهوة",
+   "bytes": 25344
+  },
+  {
+   "line": 126,
+   "file": "day30-line126.mp3",
+   "sentence_id": "zh-a1-day30r-126",
+   "zh": "我觉得学中文很有意思。",
+   "pinyin": "Wǒ juéde xué Zhōngwén hěn yǒuyìsi.",
+   "ar": "أنا شايف تعلم الصيني ممتع",
+   "bytes": 20928
+  },
+  {
+   "line": 127,
+   "file": "day30-line127.mp3",
+   "sentence_id": "zh-a1-day30r-127",
+   "zh": "这个多少钱？",
+   "pinyin": "Zhège duōshao qián?",
+   "ar": "ده بكام؟",
+   "bytes": 11712
+  },
+  {
+   "line": 128,
+   "file": "day30-line128.mp3",
+   "sentence_id": "zh-a1-day30r-128",
+   "zh": "完了。",
+   "pinyin": "Wán le.",
+   "ar": "كده خلصنا",
+   "bytes": 9024
+  }
+ ]
+}
